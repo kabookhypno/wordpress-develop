@@ -31,7 +31,7 @@
  * @global array $shortcode_tags
  *
  * @param string $text  The text to be formatted.
- * @param bool   $reset Set to true for unit testing. Translated patterns will reset.
+ * @param bool   $reset Optional. Set to true for unit testing. Translated patterns will reset. Default false.
  * @return string The string replaced with HTML entities.
  */
 function wptexturize( $text, $reset = false ) {
